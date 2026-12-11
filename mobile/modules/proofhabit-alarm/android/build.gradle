@@ -1,0 +1,10 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+group = 'expo.modules.proofhabitalarm'
+version = '1.0.0'
+android {
+  namespace 'expo.modules.proofhabitalarm'
+  defaultConfig { versionCode 1; versionName '1.0.0' }
+}

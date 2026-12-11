@@ -1,0 +1,32 @@
+.build-tools/
+releases/*.apk
+releases/*.idsig
+
+# Local credentials, signing material, and application data
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.key
+*.p8
+*.p12
+signing.json
+local.properties
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+
+# Generated build output and local agent configuration
+node_modules/
+.expo/
+.gradle/
+.cxx/
+.kotlin/
+**/build/
+.claude/
+.codex/
+.agents/
+mobile/dependency-audit.json
